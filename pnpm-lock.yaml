@@ -73,8 +73,8 @@ importers:
         specifier: ^2.7.6
         version: 2.10.2(webpack@5.111.1)
       postcss-loader:
-        specifier: ^8.2.1
-        version: 8.2.1(postcss@8.5.28)(typescript@5.9.3)(webpack@5.111.1)
+        specifier: ^8.2.2
+        version: 8.2.2(postcss@8.5.28)(typescript@5.9.3)(webpack@5.111.1)
       sass:
         specifier: ^1.108.2
         version: 1.108.2
@@ -976,8 +976,8 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  postcss-loader@8.2.1:
-    resolution: {integrity: sha512-k98jtRzthjj3f76MYTs9JTpRqV1RaaMhEU0Lpw9OTmQZQdppg4B30VZ74BojuBHt3F4KyubHJoXCMUeM8Bqeow==}
+  postcss-loader@8.2.2:
+    resolution: {integrity: sha512-NMFUxyFeNHdQSnK0wewFwnkYwsjmohSZzGUBTjcxPMJzOOf7BVANeU8rljwkfjuWhZVRSGgCaXwV6YSkfETeyg==}
     engines: {node: '>= 18.12.0'}
     peerDependencies:
       '@rspack/core': 0.x || ^1.0.0 || ^2.0.0-0
@@ -2105,7 +2105,7 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  postcss-loader@8.2.1(postcss@8.5.28)(typescript@5.9.3)(webpack@5.111.1):
+  postcss-loader@8.2.2(postcss@8.5.28)(typescript@5.9.3)(webpack@5.111.1):
     dependencies:
       cosmiconfig: 9.0.2(typescript@5.9.3)
       jiti: 2.7.0
