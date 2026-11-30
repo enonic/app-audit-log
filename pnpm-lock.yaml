@@ -79,8 +79,8 @@ importers:
         specifier: ^1.108.2
         version: 1.108.2
       sass-loader:
-        specifier: ^17.1.0
-        version: 17.1.0(sass@1.108.2)(webpack@5.111.1)
+        specifier: ^17.1.1
+        version: 17.1.1(sass@1.108.2)(webpack@5.111.1)
       terser-webpack-plugin:
         specifier: ^5.3.6
         version: 5.6.1(postcss@8.5.28)(webpack@5.111.1)
@@ -1056,8 +1056,8 @@ packages:
     resolution: {integrity: sha512-pb/MYmXstAkysRFx8piNI1tGFNQIFA3vkE3Gq4EuA1dF6gHp/+vgZqsCGJapvy8N3Q+4o7FwvquPJcnZ7RYy4g==}
     engines: {node: '>=4'}
 
-  sass-loader@17.1.0:
-    resolution: {integrity: sha512-EZ/u/bLkAErTKvIq/f81Bz6tgL/5Brt8hWOABdTsVdO+nX0PWx2rQhR6fyxVME+MhnQrrwecMDlm2G1y07hhpQ==}
+  sass-loader@17.1.1:
+    resolution: {integrity: sha512-/0DqgO+5tTsXYdbnErt5XzPbRQqD+49brZ8+vKnzOTIRbrgPlPJGghGVFq6xgAjv9pf2TLHvLdrgEYYPEKGtGQ==}
     engines: {node: '>= 22.11.0'}
     peerDependencies:
       '@rspack/core': 0.x || ^1.0.0 || ^2.0.0-0
@@ -2164,7 +2164,7 @@ snapshots:
 
   resolve-from@4.0.0: {}
 
-  sass-loader@17.1.0(sass@1.108.2)(webpack@5.111.1):
+  sass-loader@17.1.1(sass@1.108.2)(webpack@5.111.1):
     optionalDependencies:
       sass: 1.108.2
       webpack: 5.111.1(postcss@8.5.28)(webpack-cli@7.3.1)
