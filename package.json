@@ -43,7 +43,7 @@
     "ts-loader": "^9.5.0",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.76.0",
-    "webpack": "^5.111.1",
+    "webpack": "^5.114.1",
     "webpack-cli": "^7.3.3"
   },
   "packageManager": "pnpm@11.29.0",
